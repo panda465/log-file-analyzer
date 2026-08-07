@@ -1,0 +1,10 @@
+2026-08-06 09:00:15 INFO User login successful
+2026-08-06 09:02:44 WARNING Disk usage above 80%
+2026-08-06 09:05:31 ERROR Failed login attempt
+2026-08-06 09:08:17 INFO File uploaded
+2026-08-06 09:12:09 ERROR Failed login attempt
+2026-08-06 09:15:20 INFO Password changed
+2026-08-06 09:18:45 WARNING Multiple login attempts detected
+2026-08-06 09:21:03 ERROR Database connection failed
+2026-08-06 09:25:50 INFO User logout
+2026-08-06 09:30:11 ERROR Failed login attempt
